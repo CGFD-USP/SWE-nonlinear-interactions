@@ -86,7 +86,7 @@ build on.
 
 Naming: `paper_table<NN>_<name>.py` / `paper_figure<NNN>_<name>.py`,
 where `<NN>`/`<NNN>` is the script's own compiled table/figure number in
-`JFM-template.tex` (checked via `JFM-template.aux`'s `\newlabel{tab: ...}`
+`JFM-Nonlinear-swe-paper.tex` (checked via `JFM-Nonlinear-swe-paper.aux`'s `\newlabel{tab: ...}`
 /`\newlabel{fig: ...}` entries, not creation order) and `<name>` is a
 stable descriptive name. Renumber a script whenever its own number shifts
 in the paper, so the filename can always be trusted to mean "this is
@@ -94,7 +94,7 @@ currently Table/Figure N". A script computing a number used only in prose
 (not a table or figure) is named `paper_headline_<name>.py` and also
 lives in `tables/`. Each script's own module docstring names the exact
 `\label{...}` it reproduces and the output PNG filename to copy into
-`paper-nonlinear-interactions-SWE-sphere/Figures/`; that docstring, not
+`paper-nonlinear-interactions-SWE-sphere/figures/`; that docstring, not
 this file, is the source of truth for what a script does.
 `docs/wave_sets.md` cross-references each wave-set-facing figure's script
 alongside its registry entry.

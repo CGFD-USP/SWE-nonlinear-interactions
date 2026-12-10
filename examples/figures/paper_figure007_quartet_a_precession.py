@@ -1,4 +1,4 @@
-"""Figure ``fig: quartet_a_precession`` (JFM-template.tex, subfigure (a) of
+"""Figure ``fig: quartet_a_precession`` (JFM-Nonlinear-swe-paper.tex, subfigure (a) of
 ``fig: precession_frequency``, ``sec: quartet_rh_precession``,
 ``Figures/quartet_a_rh36_precession.png``): precession frequency and
 target-mode efficiency variation for Quartet A's target triad

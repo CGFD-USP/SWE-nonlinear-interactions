@@ -2,7 +2,7 @@
 the individual-mode frequency reversal they report (Section III.A / Fig.
 3 -- at high driving amplitude, one mode's own raw phase can bend enough
 that its propagation direction flips sign)? Backs the live claim at
-JFM-template.tex's ``sec: quartet_rh_precession`` ("no such reversal
+JFM-Nonlinear-swe-paper.tex's ``sec: quartet_rh_precession`` ("no such reversal
 appears at any scale tested, including through Quartet A's own lock").
 
 Three steps, compute-first (report actual slopes/sign-flips before any

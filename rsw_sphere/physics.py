@@ -53,7 +53,7 @@ def gamma_from_he(h_e: float, g: float = G, a: float = A, Omega: float = OMEGA):
 
 def air_density_from_equivalent_depth(h_e: float, g: float = G, p_s: float = P_S):
     """Reference air density for the ``eq: enerA`` Joules conversion
-    (``JFM-template.tex``, "One way to avoid division by the total
+    (``JFM-Nonlinear-swe-paper.tex``, "One way to avoid division by the total
     energy...") -- ``rho`` in ``EK_a = (g h_0^2 a^2 pi) * rho * ||A_a||^2``.
 
     ``h_e`` (the RSW layer's equivalent depth) represents one vertical

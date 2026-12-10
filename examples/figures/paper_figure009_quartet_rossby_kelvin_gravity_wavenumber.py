@@ -1,4 +1,4 @@
-"""Figure for `sec: quartet_rossby_gravity_fast` (JFM-template.tex),
+"""Figure for `sec: quartet_rossby_gravity_fast` (JFM-Nonlinear-swe-paper.tex),
 opening Quartet C's gravity-mode wavenumber screen: as slot ``d`` is swept
 over EG(1,n)/WG(1,n), n=1..15 odd, in place of the registered EG(1,1),
 this shows the mechanism (left panel: the candidate's own coupling

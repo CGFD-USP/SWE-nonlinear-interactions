@@ -1,4 +1,4 @@
-"""Figure for ``sec: quartet_rossby_gravity_fast`` (JFM-template.tex),
+"""Figure for ``sec: quartet_rossby_gravity_fast`` (JFM-Nonlinear-swe-paper.tex),
 Quartet E (``quartet_rossby_gravity_influence_high``): EG(7,9) plays a
 double role -- sum mode closing the RH-only triad (Triad 1, with
 RH(4,5)+RH(3,4)), and a member of a second,

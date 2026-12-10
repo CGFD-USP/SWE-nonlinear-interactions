@@ -13,7 +13,7 @@ This is **two separate git repositories**, nested but independent:
   eigenproblem, `WaveSet`/`TRIAD` dynamics, the five root drivers, and
   everything under `rsw_sphere/`.
 - **`paper-nonlinear-interactions-SWE-sphere/`** — the paper itself
-  (`JFM-template.tex`, `jfm.bib`, figures), its own git history, gitignored
+  (`JFM-Nonlinear-swe-paper.tex`, `jfm.bib`, figures), its own git history, gitignored
   from the code repo. Treat it as its own repo: check `git status`/`git
   diff` there separately before and after any edit; don't assume a commit
   in one repo has anything to do with the other.
@@ -27,7 +27,7 @@ When a number changes in the code, find the LaTeX text citing it (grep the
 number or the relevant `\label{...}`) and update the prose by hand — the
 table-writer scripts print/save a standalone `\begin{table}...\end{table}`
 block (`outputs/tables/*.tex`) to copy in, they don't edit
-`JFM-template.tex` directly, and none of these scripts touch prose
+`JFM-Nonlinear-swe-paper.tex` directly, and none of these scripts touch prose
 paragraphs at all.
 
 ## Workflow philosophy

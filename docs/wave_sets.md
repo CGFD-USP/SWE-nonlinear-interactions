@@ -45,7 +45,7 @@ Output convention: every script defaults to printing/showing (`stdout` or
 `plt.show()`) when no path is given, and otherwise writes exactly where
 you tell it to — by convention `outputs/figures/wave_sets/` (gitignored).
 **None of these scripts ever write into the paper repository**; copying a
-finished figure into `paper-nonlinear-interactions-SWE-sphere/Figures/` is
+finished figure into `paper-nonlinear-interactions-SWE-sphere/figures/` is
 a separate, manual step — see §7 for the dedicated per-figure scripts
 that cover §4.3/§5's composite wave-set figures.
 
@@ -566,7 +566,7 @@ revisited should go through this rather than calling `RK44` directly.
 Each composite figure for the gravity-Rossby quartets (§4.3) and the star
 quintet (§5) has its own dedicated `examples/figures/paper_figureNNN_*.py`
 script. Script numbers are kept in sync with each script's own actual
-compiled figure number (`JFM-template.aux`'s `\newlabel{fig: ...}`, not
+compiled figure number (`JFM-Nonlinear-swe-paper.aux`'s `\newlabel{fig: ...}`, not
 creation order); a script whose figure is dropped from the paper is
 deleted rather than renumbered into a slot that no longer means anything
 (see `examples/README.md`).
@@ -583,7 +583,7 @@ deleted rather than renumbered into a slot that no longer means anything
 
 Each is runnable standalone and writes under
 `outputs/figures/wave_sets/<key>/`; copying the finished PNG into
-`paper-nonlinear-interactions-SWE-sphere/Figures/` under the filename the
+`paper-nonlinear-interactions-SWE-sphere/figures/` under the filename the
 paper's own `\includegraphics` expects is a separate, manual step (each
 script's own module docstring names the target file).
 
@@ -597,7 +597,7 @@ python examples/figures/paper_figure014_quintet_gravity_star_panel.py
 python examples/figures/paper_figure015_quintet_gravity_influence_star_panel.py
 ```
 
-The Quartet A/B precession-frequency figure (JFM-template.tex
+The Quartet A/B precession-frequency figure (JFM-Nonlinear-swe-paper.tex
 `fig: precession_frequency`) has no analogous composite script: it is two
 independent PNGs (`run_sweep.py --wave-set quartet_rh_preference` for
 Quartet A, `examples/raphaldini2022_compare/precession_comparison.py` for

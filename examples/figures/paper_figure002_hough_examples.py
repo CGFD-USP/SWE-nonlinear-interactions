@@ -1,4 +1,4 @@
-"""Figure ``fig: hough_examples`` (JFM-template.tex, four subfigures
+"""Figure ``fig: hough_examples`` (JFM-Nonlinear-swe-paper.tex, four subfigures
 ``fig: hough_rh``/``hough_eg``/``hough_wig``/``hough_rh34``): spatial
 structure (height field + velocity arrows) of four representative Hough
 harmonics -- RH(1,2), EG(1,1), WG(2,4), RH(3,4) -- at h_e=10 000m.

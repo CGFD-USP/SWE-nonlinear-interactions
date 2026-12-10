@@ -1,4 +1,4 @@
-"""Figure for `sec: quartet_rossby_gravity_fast` (JFM-template.tex),
+"""Figure for `sec: quartet_rossby_gravity_fast` (JFM-Nonlinear-swe-paper.tex),
 Quartet D's efficiency-variation sensitivity to WG(3,9)'s driving
 velocity: (a) 1D sweep, Rossby modes only; (b) 2D heatmap, RH(4,5) target.
 

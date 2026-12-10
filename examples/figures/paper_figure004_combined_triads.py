@@ -1,4 +1,4 @@
-"""Figure ``fig: combined`` (JFM-template.tex, ``sec: combined``):
+"""Figure ``fig: combined`` (JFM-Nonlinear-swe-paper.tex, ``sec: combined``):
 combined Rossby-gravity triads. Top row: Triad C (EG(1,1)+RH(3,4)+RH(4,5)),
 target EG(1,1). Middle row: the same Triad C, retargeted to RH(3,4).
 Bottom row: Triad D (EG(6,9)+RH(1,7)+EG(7,9)), target EG(6,9). Each row is

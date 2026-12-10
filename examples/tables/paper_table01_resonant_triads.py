@@ -1,4 +1,4 @@
-"""Table 1 (``\\label{tab: master}``, JFM-template.tex, section "Resonant
+"""Table 1 (``\\label{tab: master}``, JFM-Nonlinear-swe-paper.tex, section "Resonant
 triads" / ``sec: resonant``): each mode's frequency, linear period, and
 coupling coefficient, together with the mismatch and pump mode, for the
 four single-triad examples discussed in that section (Triad A/B in

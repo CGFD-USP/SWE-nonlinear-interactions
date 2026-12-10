@@ -112,7 +112,7 @@ def velocity_to_amplitude(u_target, u_component, h_e, g=9.8):
     ``u_target`` m/s for a real initial amplitude.
 
     **Includes the factor of 2 from the paper's own derivation**
-    (``eq: Azonal`` in ``JFM-template.tex``): the physical field is
+    (``eq: Azonal`` in ``JFM-Nonlinear-swe-paper.tex``): the physical field is
     ``A*(u,iv,h) + conj(A)*(u,-iv,h) = 2*Re(A)*u`` (for the u-component),
     so a real amplitude ``A`` produces a physical zonal velocity
     ``U = 2*A*u_component``, i.e. ``A = U / (2 * norm_component(u_component)

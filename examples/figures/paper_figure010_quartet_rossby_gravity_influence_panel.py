@@ -1,4 +1,4 @@
-"""Figure for ``sec: quartet_rossby_gravity_fast`` (JFM-template.tex),
+"""Figure for ``sec: quartet_rossby_gravity_fast`` (JFM-Nonlinear-swe-paper.tex),
 Quartet D (``quartet_rossby_gravity_influence``): WG(7,9) is the shared
 SUM mode of both constituent triads (RH(3,4)+RH(4,5)+WG(7,9) and
 WG(3,9)+RH(4,5)+WG(7,9)), with RH(4,5) the other shared member.

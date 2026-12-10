@@ -1,4 +1,4 @@
-"""Figure ``fig: cap4ex1`` (JFM-template.tex, ``sec: quartet_rh_gravity``,
+"""Figure ``fig: cap4ex1`` (JFM-Nonlinear-swe-paper.tex, ``sec: quartet_rh_gravity``,
 ``Figures/quartet_rossby_kelvin_panel.png``): Quartet C (RH(4,5)+RH(3,4)+
 RH(1,2)+EG(1,1)) at all four modes driven equally at 40 m/s -- a symmetric
 IC, not the registry's own default (a=b=c=d=30 m/s), chosen to look for

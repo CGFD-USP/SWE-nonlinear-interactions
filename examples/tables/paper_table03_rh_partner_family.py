@@ -1,4 +1,4 @@
-"""Table ``tab: rhfamily`` (JFM-template.tex, "Rossby-only quartet" ->
+"""Table ``tab: rhfamily`` (JFM-Nonlinear-swe-paper.tex, "Rossby-only quartet" ->
 "Partner preference", ``sec: quartet_rh_preference``): the RH(4,5)+RH(1,2)
 driving pair against every even-n RH(3,n) target, n=4..16 -- isolated
 triad efficiency E plus the efficiency variation Delta-E_a (eq: effvar)

@@ -1,4 +1,4 @@
-"""Table ``tab: quintet_master`` (JFM-template.tex, ``sec:5waves``): one
+"""Table ``tab: quintet_master`` (JFM-Nonlinear-swe-paper.tex, ``sec:5waves``): one
 merged table across Quintet A and Quintet B, mirroring
 ``tab: quartet_master`` (\\S sec:coupled) via the same
 ``wave_set_master_table`` machinery. Both quintets have 3 constituent

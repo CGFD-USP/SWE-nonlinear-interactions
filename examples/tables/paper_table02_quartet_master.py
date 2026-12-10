@@ -1,4 +1,4 @@
-"""Table ``tab: quartet_master`` (JFM-template.tex, ``sec:coupled``): one
+"""Table ``tab: quartet_master`` (JFM-Nonlinear-swe-paper.tex, ``sec:coupled``): one
 merged table across Quartets A/B/C/D/E -- each mode's frequency, linear
 period, initial zonal velocity/amplitude, and per-triad coupling
 coefficients, one group per quartet. Mirrors Table ``tab: master``'s

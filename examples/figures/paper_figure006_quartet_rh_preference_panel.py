@@ -1,4 +1,4 @@
-"""Figure ``fig: cap42`` (JFM-template.tex, ``sec: quartet_rh_preference``,
+"""Figure ``fig: cap42`` (JFM-Nonlinear-swe-paper.tex, ``sec: quartet_rh_preference``,
 ``Figures/quartet_rh_preference_panel.png``): energy-integration comparison
 row for Quartet A -- (left) the triad completed with RH(3,6), (middle) the
 triad completed with RH(3,4), (right) the full four-wave configuration.

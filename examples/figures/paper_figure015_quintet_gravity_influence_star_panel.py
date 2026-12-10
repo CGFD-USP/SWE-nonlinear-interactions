@@ -1,4 +1,4 @@
-"""Figure ``fig: quintetpanel_b`` (JFM-template.tex, ``sec: quintet_b``,
+"""Figure ``fig: quintetpanel_b`` (JFM-Nonlinear-swe-paper.tex, ``sec: quintet_b``,
 ``Figures/quintet_gravity_influence_star_panel.png``): Quintet B
 (``quintet_gravity_influence_star``), Quartet D
 (quartet_rossby_gravity_influence) with a third private member EG(3,9)

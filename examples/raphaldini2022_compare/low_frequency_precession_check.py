@@ -4,7 +4,7 @@ oscillations, the way Raphaldini et al. (2022) report (their Figs.
 mode's kinetic energy tracks the efficiency peak)? A distinct claim from
 their Fig. 3 individual-mode phase reversal already checked in
 ``individual_mode_reversal_investigation.py`` -- this script checks the
-OTHER finding. Backs the live claim at JFM-template.tex's ``sec:
+OTHER finding. Backs the live claim at JFM-Nonlinear-swe-paper.tex's ``sec:
 quartet_rh_precession`` ("efficiency peaks in both quartets also
 coincide with elevated low-frequency spectral power ...").
 

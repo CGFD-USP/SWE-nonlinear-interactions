@@ -1,4 +1,4 @@
-"""Figure ``fig: rossby_only`` (JFM-template.tex, ``sec: rossbyonly``):
+"""Figure ``fig: rossby_only`` (JFM-Nonlinear-swe-paper.tex, ``sec: rossbyonly``):
 Rossby-only triads. Top row: Triad A (RH(3,10)+RH(1,2)+RH(4,5)), target
 RH(3,10); bottom row: Triad B (RH(3,4)+RH(1,2)+RH(4,5)), target RH(3,4).
 Each row is (efficiency map, energy time integration).

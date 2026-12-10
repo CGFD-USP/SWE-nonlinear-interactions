@@ -1,4 +1,4 @@
-"""Figure ``fig: quintetpanel`` (JFM-template.tex, ``sec: quintet``,
+"""Figure ``fig: quintetpanel`` (JFM-Nonlinear-swe-paper.tex, ``sec: quintet``,
 ``Figures/quintet_gravity_star_panel.png``): Quintet A (``quintet_gravity_star``,
 Quartet C + EG(7,9) closing the shared edge RH(4,5)+RH(3,4) a second
 time) at its registered velocities.

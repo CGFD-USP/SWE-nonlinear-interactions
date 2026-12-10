@@ -5,7 +5,7 @@ Raupp & Bustamante (2022, Phys. Fluids 34)'s own barotropic non-divergent
 vorticity equation, on the identical four-wave topology (their (n,m)
 modes {(3,1),(7,3),(5,4),(9,2)}, here "Quartet B", registered as
 `quartet_rh_borrowed_topology` in `../../wave_sets_default.yaml`). Backs
-JFM-template.tex's `sec: quartet_rh_precession`: Table
+JFM-Nonlinear-swe-paper.tex's `sec: quartet_rh_precession`: Table
 `precession_comparison` and Figure `borrowed_topology_precession`.
 
 The barotropic model itself (`rsw_sphere.utilities.barotropic_vort_model`)
@@ -37,7 +37,7 @@ frequency + RSW efficiency vs. amplitude scale) is cached to the given
 `.npz` path and only recomputed if that file is missing (delete it to
 force a recompute); pass `--plot-only` to re-plot from an existing cache
 without touching the sweep. Copy the resulting PNG into
-`paper-nonlinear-interactions-SWE-sphere/Figures/` to update the paper.
+`paper-nonlinear-interactions-SWE-sphere/figures/` to update the paper.
 
 ## Other scripts
 

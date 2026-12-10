@@ -1,4 +1,4 @@
-"""Figure ``fig: 1`` (JFM-template.tex, ``\\label{fig: 1}``, end of the
+"""Figure ``fig: 1`` (JFM-Nonlinear-swe-paper.tex, ``\\label{fig: 1}``, end of the
 Hough-harmonics background section): dispersion relation of the RSW
 equations on the sphere at h_e=10 000m -- frequency and period vs. zonal
 wavenumber for the EG/WG/RH wave families.

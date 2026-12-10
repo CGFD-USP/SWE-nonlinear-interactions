@@ -1,5 +1,5 @@
 """Table ``precession_comparison`` and Figure ``borrowed_topology_precession``
-(JFM-template.tex, ``sec: quartet_rh_precession``): efficiency and
+(JFM-Nonlinear-swe-paper.tex, ``sec: quartet_rh_precession``): efficiency and
 dynamical-phase precession frequency, Raphaldini et al. (2022)'s own
 barotropic vorticity equation vs. this paper's RSW system, on the
 identical four-wave topology (their (n,m) modes {(3,1),(7,3),(5,4),(9,2)},
@@ -165,7 +165,7 @@ def _report(label, Phi1, Phi2, T):
 def print_table():
     """Print Table ``precession_comparison``'s own numbers (barotropic
     vs. RSW: delta1, efficiency peak, precession freq control/peak) --
-    the same quantities hand-typed into JFM-template.tex's ``tab:
+    the same quantities hand-typed into JFM-Nonlinear-swe-paper.tex's ``tab:
     precession_comparison``.
     """
     ws, spec = build_rsw_waveset()
